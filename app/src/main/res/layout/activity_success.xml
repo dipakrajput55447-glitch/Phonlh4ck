@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#1B7F3B"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:gravity="center" android:padding="24dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="✓" android:textColor="#FFFFFF" android:textSize="64sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="Payments Successful" android:textColor="#FFFFFF" android:textSize="20sp" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/tvDateTime" android:text="29 December 2026 at 08:20 am" android:textColor="#D9F2E0" android:textSize="14sp" android:layout_marginTop="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="vertical" android:background="#FFFFFF" android:padding="18dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:id="@+id/tvAvatar" android:text="GO" android:textColor="#FFFFFF" android:textSize="18sp" android:gravity="center" android:background="#0D99FF" android:layout_width="56dp" android:layout_height="56dp"/>
+                <LinearLayout android:orientation="vertical" android:layout_marginStart="14dp" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/tvPayeeName" android:text="Parivahan Seva" android:textColor="#111111" android:textSize="16sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:id="@+id/tvUpiId" android:text="morth@parivahan" android:textColor="#777777" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <TextView android:id="@+id/tvAmount" android:text="₹1" android:textColor="#111111" android:textSize="22sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:orientation="vertical" android:background="#7B2CBF" android:gravity="center" android:padding="22dp" android:layout_margin="14dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Your Licence will be\navailable in 24 Hours" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:text="Check back in this app tomorrow to download your digital DL." android:textColor="#F3E8FF" android:textSize="12sp" android:gravity="center" android:layout_marginTop="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/btnDone" android:text="Done" android:textColor="#5E35B1" android:textSize="18sp" android:textStyle="bold" android:gravity="center" android:padding="18dp" android:background="#FFFFFF" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>

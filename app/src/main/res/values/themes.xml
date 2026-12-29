@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Sarathi" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">#0B3D91</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">#F4F6FA</item>
+        <item name="colorPrimary">#0B3D91</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorAccent">#FF9933</item>
+    </style>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout android:orientation="vertical" android:background="@drawable/header_bg" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:text="BharatKosh Payment Gateway" android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:text="Secure UPI Transaction • Government of India" android:textColor="#C8D8F0" android:textSize="11sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <LinearLayout android:orientation="vertical" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:text="Payment Summary" android:textColor="#0B3D91" android:textSize="15sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <LinearLayout android:orientation="horizontal" android:paddingTop="10dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Service" android:textColor="#666" android:textSize="13sp" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            <TextView android:text="Driving Licence Fee" android:textColor="#222" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:paddingTop="6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Application No." android:textColor="#666" android:textSize="13sp" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/tvAppId" android:text="DL-2024-XXXXXX" android:textColor="#222" android:textSize="13sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:paddingTop="6dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="Total Payable" android:textColor="#666" android:textSize="13sp" android:textStyle="bold" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            <TextView android:text="₹1.00" android:textColor="#0B3D91" android:textSize="18sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <View android:background="#E0E4EB" android:layout_marginTop="16dp" android:layout_width="match_parent" android:layout_height="1dp"/>
+
+        <TextView android:text="Select Payment Method" android:textColor="#0B3D91" android:textSize="14sp" android:textStyle="bold" android:layout_marginTop="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <RadioGroup android:id="@+id/rgUpi" android:orientation="horizontal" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/rbGPay" android:text="Google Pay" android:checked="true" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/rbPhonePe" android:text="PhonePe" android:layout_marginStart="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <RadioButton android:id="@+id/rbPaytm" android:text="Paytm" android:layout_marginStart="10dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <TextView android:id="@+id/tvUpiApp" android:text="Paying via: Google Pay" android:textColor="#0B3D91" android:textSize="12sp" android:layout_marginTop="6dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/etPin" android:hint="Enter 4 or 6 digit UPI PIN" android:inputType="numberPassword" android:maxLength="6" android:textSize="16sp" android:layout_marginTop="18dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+
+        <Button android:id="@+id/btnPay" android:text="Verify &amp; Pay ₹1" android:background="@drawable/btn_gov_bg" android:textColor="#FFFFFF" android:textSize="15sp" android:layout_marginTop="14dp" android:layout_width="match_parent" android:layout_height="52dp"/>
+
+        <TextView android:id="@+id/tvStatus" android:textColor="#D32F2F" android:textSize="13sp" android:layout_marginTop="12dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
